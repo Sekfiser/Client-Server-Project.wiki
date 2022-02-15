@@ -1,7 +1,7 @@
 # "Клинент-серверное приложение"
 
 
-![Клиент-сервер](https://github.com/Sekfiser/Client-Server-Project/blob/main/Doc/wiki_banner.png)
+![Клиент-сервер](https://github.com/Sekfiser/Client-Server-Project/blob/main/Doc/documentation.md)
 
 
 

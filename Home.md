@@ -2,7 +2,7 @@
 
 
 
-![Клиент-сервер](https://github.com/Sekfiser/Client-Server-Project/blob/main/Doc/modBran.jpg)
+![Клиент-сервер](https://github.com/Sekfiser/Client-Server-Project/blob/main/Doc/wiki_banner.png)
 
 
 
